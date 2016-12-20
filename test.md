@@ -1,7 +1,7 @@
 List of resources for Bitcoin and the Blockchain
 
 Coins:
-Bitcoin
+[Bitcoin](http://bitcoin.org/)
 Ethereum
 Zcash
 Ripple
